@@ -8,3 +8,5 @@ data/*.csv
 # Power BI: file di cache locali
 **/.pbi/localSettings.json
 **/.pbi/cache.abf
+
+.env
