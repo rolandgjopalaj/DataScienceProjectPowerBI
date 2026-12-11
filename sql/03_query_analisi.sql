@@ -1,3 +1,10 @@
+-- Le domande da rispondere
+-- 1. Fatturato e numero di ordini per mese (GROUP BY su year_month).
+-- 2. Le 10 categorie con più fatturato.
+-- 3. Percentuale di ordini in ritardo per stato del cliente.
+-- 4. Voto medio delle recensioni con ritardo e senza ritardo.
+-- 5. Fatturato cumulato mese per mese, con una window function:
+
 -- ---------------------------------------------------------------------
 -- 1. Fatturato e numero di ordini per mese
 --    COUNT(DISTINCT order_id) perche' fact_order_items ha una riga per
