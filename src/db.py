@@ -14,6 +14,3 @@ def get_engine():
 def query(sql: str) -> pd.DataFrame:
     """Esegue una query e restituisce un DataFrame."""
     return pd.read_sql(sql, get_engine())
-
-orders = query("SELECT * FROM dw.fact_order_items LIMIT 5")
-print(orders)
