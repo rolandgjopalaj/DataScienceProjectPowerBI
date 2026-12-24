@@ -31,6 +31,8 @@ SELECT o.order_id,
        o.order_purchase_timestamp::timestamp::date AS order_date,
        o.order_delivered_customer_date::timestamp::date
          - o.order_purchase_timestamp::timestamp::date AS delivery_days,
+       o.order_delivered_customer_date::timestamp::date
+         - o.order_estimated_delivery_date::timestamp::date AS days_late,
        CASE
          WHEN o.order_delivered_customer_date IS NULL THEN NULL
          WHEN o.order_delivered_customer_date::timestamp::date
